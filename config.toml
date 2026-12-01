@@ -1,0 +1,3 @@
+[ui.notifications.title]
+enabled = true
+items = ["action-required", "spinner", "activity", "session-name"]

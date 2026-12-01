@@ -1,0 +1,7 @@
+*
+!/.gitignore
+!/README.md
+!/brand-cursor.py
+!/config.toml
+!/hooks/
+!/hooks/brand-cursor.json

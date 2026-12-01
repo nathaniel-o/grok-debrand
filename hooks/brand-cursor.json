@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$HOME/.grok/brand-cursor.py\" --install-wrapper"
+          }
+        ]
+      }
+    ]
+  }
+}
