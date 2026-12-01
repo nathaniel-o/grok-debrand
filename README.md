@@ -1,8 +1,7 @@
 # Grok TUI de-brand
 
 This replaces the visible "Grok Build" name in the Grok Build terminal UI with Cursor, and removes the "Welcome to the new Grok Build!" announcement. The official `agent-host` download is left untouched so `grok update` still works.
-
-Nothing in other projects is part of this. Copy these files onto each machine.
+Copy these files onto each machine.
 
 ## Tracked files
 
